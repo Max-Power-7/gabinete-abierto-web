@@ -1,0 +1,73 @@
+[
+    {
+        "id": "encendido",
+        "titulo": "Primer encendido",
+        "archivo": "audio/encendido.mp3",
+        "duracion": 60.2,
+        "bpm": 103,
+        "secciones": [
+            {
+                "nombre": "Pulso",
+                "inicio": 0.25
+            },
+            {
+                "nombre": "Secuencia",
+                "inicio": 9.57
+            },
+            {
+                "nombre": "Caché",
+                "inicio": 28.21
+            },
+            {
+                "nombre": "Reposo",
+                "inicio": 46.85
+            }
+        ]
+    },
+    {
+        "id": "bus",
+        "titulo": "Bus nocturno",
+        "archivo": "audio/bus.mp3",
+        "duracion": 56.6,
+        "bpm": 78,
+        "secciones": [
+            {
+                "nombre": "Señal",
+                "inicio": 0.25
+            },
+            {
+                "nombre": "Ventanas",
+                "inicio": 12.56
+            },
+            {
+                "nombre": "Trayecto",
+                "inicio": 37.17
+            }
+        ]
+    },
+    {
+        "id": "turbo",
+        "titulo": "Modo turbo",
+        "archivo": "audio/turbo.mp3",
+        "duracion": 51.5,
+        "bpm": 122,
+        "secciones": [
+            {
+                "nombre": "Reloj",
+                "inicio": 0.25
+            },
+            {
+                "nombre": "Doble canal",
+                "inicio": 8.12
+            },
+            {
+                "nombre": "Impulso",
+                "inicio": 23.86
+            },
+            {
+                "nombre": "Suspensión",
+                "inicio": 39.59
+            }
+        ]
+    }
+]

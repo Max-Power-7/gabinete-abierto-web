@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Gabinete Abierto · Enciclopedia de hardware</title>
+        <meta
+            name="description"
+            content="Explora tu PC por dentro. Conoce sus componentes, simula el rendimiento y sigue guías ilustradas de armado y mantenimiento." />
+        <link rel="canonical" href="https://max-power-7.github.io/gabinete-abierto-web/" />
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content="Gabinete Abierto · Explora tu PC" />
+        <meta
+            property="og:description"
+            content="De la CPU al último cable: enciclopedia interactiva, simulador y guías ilustradas de hardware." />
+        <meta property="og:url" content="https://max-power-7.github.io/gabinete-abierto-web/" />
+        <meta property="og:image" content="https://max-power-7.github.io/gabinete-abierto-web/img/compartir.jpg" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Gabinete Abierto · Explora tu PC" />
+        <meta name="twitter:description" content="Explora componentes, simula tu PC y aprende a cuidarla." />
+        <meta name="twitter:image" content="https://max-power-7.github.io/gabinete-abierto-web/img/compartir.jpg" />
+        <link rel="icon" href="img/bit.svg" />
+        <link rel="stylesheet" href="css/base.css" />
+        <script type="module" src="js/app.js"></script>
+    </head>
+    <body>
+        <header>
+            <div class="ancho barra">
+                <a class="marca" href="#inicio"
+                    ><img src="img/bit.svg" alt="" width="48" height="48" />Gabinete Abierto</a
+                >
+                <button id="buscar" aria-label="Buscar en la enciclopedia">
+                    <span data-icono="buscar"></span><span>Buscar en la enciclopedia</span><kbd>/</kbd>
+                </button>
+                <button id="sonido" aria-label="Sonido y música" title="Sonido y música"></button>
+                <button id="tema" aria-label="Cambiar tema" title="Cambiar tema"></button>
+            </div>
+        </header>
+        <main class="ancho" tabindex="-1">
+            <noscript>Activa JavaScript para explorar la PC y generar tu guía.</noscript>
+        </main>
+        <footer>
+            <div class="ancho barra">
+                <div class="teclas">
+                    <kbd>↑</kbd><kbd>↓</kbd> Navegar <kbd>Enter</kbd> Seleccionar <kbd>Esc</kbd> Volver
+                </div>
+                <button id="pista"><span data-icono="musica"></span><span id="nombre">Primer encendido</span></button>
+                <a href="#acerca">Créditos <span data-icono="info"></span></a>
+            </div>
+        </footer>
+        <dialog id="ventana" aria-labelledby="titulo-dialogo"></dialog>
+    </body>
+</html>
